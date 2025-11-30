@@ -1,8 +1,10 @@
-# AI-Based Investigation of Illegal Tree Logging Using Tree Biometrics
+# TreeRingForensics : AI-Based Investigation of Illegal Tree Logging Using Tree Biometrics
 
 ## Project Overview
 
-This project is an innovative AI-driven approach to combat illegal tree logging by leveraging advanced deep learning algorithms. It focuses on using tree biometrics to match images of tree stumps found at illegal logging sites with logs, helping authorities track and identify illegally harvested trees. The system provides high accuracy in determining whether a tree has been illegally cut by analyzing image data.
+This project is an innovative AI-driven approach designed to combat illegal tree logging by leveraging advanced **deep learning** algorithms and **tree biometrics**.
+
+It uses **dendrochronology** (tree ring analysis) to compare images of tree stumps found at illegal logging sites with a central database of legally harvested logs. This system provides a high-accuracy **forensic tool** for forest departments, helping authorities track and identify illegally harvested trees, verify timber provenance, and ensure compliance with environmental law.
 
 ## Features
 - **Tree Log Matching**: Matches images of tree stumps with tree logs to track illegal logging.
